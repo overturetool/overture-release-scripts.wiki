@@ -1,7 +1,7 @@
 This page contains details on managing the Overture FMU plugin (Overture FMU)
 
 # Overture FMU Dependencies 
-The figure below shows how the different dependencies related to Overture FMU works.
+The figure below shows how the different dependencies related to Overture FMU work.
 ![Overture FMU Dependencies](https://github.com/overturetool/overture-release-scripts/blob/master/wiki_figures/overture_fmu_dependencies.png)
 
 **Therefore, when a new version of Overture is released and Overture FMU is updated to reflect this, the following is required:**
