@@ -1,12 +1,12 @@
-This page contains details on managing the Overture FMU plugin (Overture FMU)
+This page contains details on managing the Overture FMU plugin (the Overture FMU)
 
 # Overture FMU Dependencies 
-The figure below shows how the different dependencies related to Overture FMU work.
+The figure below shows how the dependencies between the Overture FMU and other Overture-based tools.
 ![Overture FMU Dependencies](https://github.com/overturetool/overture-release-scripts/blob/master/wiki_figures/overture_fmu_dependencies.png)
 
-**Therefore, when a new version of Overture is released and Overture FMU is updated to reflect this, the following is required:**
-- To update VDM2C to a newer version of Overture requires changing 1 dependency
-- To update Crescendo to a newer version of Overture requires changing 1 dependency
-- To update Overture FMU to a newer version requires changing 3 dependencies: 1 to crescendo, 1 to VDM2C and 1 to Overture. 
-- The dependency to Overture must be the same across VDM2C, Crescendo, and Overture FMU.
-- VDM2C and Crescendo **MUST** be released before Overture FMU
+**When a new version of Overture is released, the Overture FMU must be updated accordingly. Specifically, the following must be done:**
+- Update VDM2C to a newer version of Overture by changing one dependency
+- Update Crescendo to a newer version of Overture by changing one dependency
+- Update the Overture FMU to a newer version by changing three dependencies: one for Crescendo, one for VDM2C and one for Overture. 
+- The dependency for Overture must be the same for VDM2C, Crescendo, and the Overture FMU.
+- VDM2C and Crescendo **MUST** be released before the Overture FMU
