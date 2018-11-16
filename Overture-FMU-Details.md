@@ -1,4 +1,4 @@
-This page contains details on managing the Overture FMU plugin
+This page contains details on managing the Overture FMU plugin (Overture FMU)
 
 # Overture FMU Dependencies 
 The figure below shows how the different dependencies related to Overture FMU works.
