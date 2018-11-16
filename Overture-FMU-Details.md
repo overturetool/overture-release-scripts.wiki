@@ -7,4 +7,5 @@ The figure below shows how the different dependencies related to Overture FMU wo
 **Therefore, when a new version of Overture is released and Overture FMU should be be updated to use this newer version the following is required, in the given order:**
 - To update VDM2C to a newer version of Overture requires changing 1 dependency
 - To update Crescendo to a newer version of Overture requires changing 1 dependency
-- To update Overture FMU to a newer version corresponding to a newer version of Crescendo, VDM2C and Overture requires changing 3 dependencies
+- To update Overture FMU to a newer version requires changing 3 dependencies: 1 to crescendo, 1 to VDM2C and 1 to Overture. 
+- The dependency to Overture must be the same across VDM2C, Crescendo, and Overture FMU.
