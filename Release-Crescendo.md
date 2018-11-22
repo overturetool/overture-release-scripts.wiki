@@ -1,0 +1,13 @@
+To release Crescendo the following shall be carried out in the `development` branch:
+- Update Overture.release.properties in `<root>` to match the new versions.
+- If Overture has been updated then update Overture Version in `<root>/pom.xml`. [Example](https://github.com/crescendotool/crescendo/commit/d33404d87a00730f71dcdf4d37e4bb97dca07ccb)
+- If Overture has been updated AND uses a new version of eclipse then update the eclipse version in: `<root>/ide/pom.xml`. [Example](https://github.com/crescendotool/crescendo/commit/d33404d87a00730f71dcdf4d37e4bb97dca07ccb)
+- Updated update sites in `ide/platform/p2.inf`. (TBD)
+- Push to `development`
+- Verify that Jenkins builds it
+- Run the script `perform_release.sh`.
+- This will create a tag with `Release/<new version>`
+- Merge this tag into `master`
+- Push `master`.
+- Download binaries after Jenkins has finished at: http://overture.au.dk/crescendo/
+- Create release on github with binaries and notes.
