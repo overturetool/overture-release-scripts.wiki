@@ -9,5 +9,5 @@ To release Crescendo the following shall be carried out in the `development` bra
 - This will create a tag with `Release/<new version>`
 - Merge this tag into `master`
 - Push `master`.
-- Download binaries after Jenkins has finished at: http://overture.au.dk/crescendo/
+- Download binaries after Jenkins has finished at: http://overture.au.dk/crescendo/ e.g. http://overture.au.dk/crescendo/master/Build-6_2018-11-22_11-51/
 - Create release on github with binaries and notes.
